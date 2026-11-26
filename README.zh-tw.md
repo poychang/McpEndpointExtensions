@@ -12,7 +12,7 @@ McpEndpointExtensions 是一個小型 ASP.NET Core 擴充程式庫，可讓單�
 
 ## 專案狀態
 
-此 repository 包含程式庫原始碼、可執行的 ASP.NET Core 範例應用程式，以及用於 endpoint 註冊與依路由篩選工具行為的 MSTest 測試。程式庫目標框架為 `net8.0`、`net9.0`、`net10.0`。套件發佈版本與 `ModelContextProtocol.AspNetCore` 相依套件版本共用 `src/McpEndpointExtensions.csproj` 中的 `Version` 屬性。
+此 repository 包含程式庫原始碼、可執行的 ASP.NET Core 範例應用程式，以及用於 endpoint 註冊與依路由篩選工具行為的 MSTest 測試。程式庫目標框架為 `net8.0`、`net9.0`、`net10.0`、`net11.0`。套件發佈版本與 `ModelContextProtocol.AspNetCore` 相依套件版本共用 `src/McpEndpointExtensions.csproj` 中的 `Version` 屬性。
 
 ## 運作方式
 
@@ -109,7 +109,7 @@ public sealed class Domain1Tools
 dotnet build ModelContextProtocol.slnx
 ```
 
-此 solution 已使用 .NET SDK `10.0.300` 驗證。
+此 solution 已使用 .NET SDK `11.0.100` 驗證。
 
 ## NuGet 發佈流程
 
