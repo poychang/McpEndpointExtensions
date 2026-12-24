@@ -12,7 +12,9 @@ Use it when a single MCP server needs route-level tool isolation, for example:
 
 ## Project Status
 
-This repository contains the library source, a runnable ASP.NET Core sample application, and MSTest coverage for the endpoint registration and per-route tool filtering behavior. The library targets `net8.0`, `net9.0`, `net10.0`, and `net11.0`. Its package version and `ModelContextProtocol.AspNetCore` dependency share the `Version` property in `src/McpEndpointExtensions.csproj`.
+This repository contains the library source, a runnable ASP.NET Core sample application, and MSTest coverage for the endpoint registration and per-route tool filtering behavior. The library targets `net10.0` and `net11.0`. Its package version and `ModelContextProtocol.AspNetCore` dependency share the `Version` property in `src/McpEndpointExtensions.csproj`.
+
+Starting with 2.5.0, upgrade to .NET 10 or .NET 11. [MCP C# SDK 2.5.0](https://github.com/modelcontextprotocol/csharp-sdk/releases/tag/v2.5.0) no longer provides ASP.NET Core assets for .NET 8 or .NET 9. If you cannot migrate immediately, pin this library to 2.4.1, the last compatible release. Both older .NET versions are out of support.
 
 ## How It Works
 
